@@ -25,7 +25,7 @@ To get started with the Vocational Motivation project, follow these steps:
 1. Open your terminal or command prompt.
 2. Use the following command to clone the repository:
    ```bash
-   git clone https://github.com/yourusername/vocational-motivation.git
+   git clone https://github.com/thaumaturgists/Vocational-Motivation.git
    ```
 
 === Setting Up Your Development Environment ===
