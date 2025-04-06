@@ -38,10 +38,11 @@ Open the project in your preferred code editor (e.g., [https://code.visualstudio
 
 === Understanding the Project Structure ===
 The project structure is organized as follows:
-* `index.html` - The main HTML file for the quiz interface.
-* `style.css` - The CSS file for styling the website.
-* `scripts.js` - The JavaScript file that handles quiz logic and question generation.
 * `data/` - A folder containing documentation and question data.
+* `index.html` - The main HTML file for the quiz interface.
+* `scripts.js` - The JavaScript file that handles quiz logic and question generation.
+* `style.css` - The CSS file for styling the website.
+
 
 === Using Templates ===
 Templates can be used to create a consistent look and feel across your quiz pages. Modify the `index.html` file to customize the layout.
