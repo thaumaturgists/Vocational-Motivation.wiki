@@ -14,26 +14,27 @@ To get started with the Vocational Motivation project, follow these steps:
 === Cloning the Repository ===
 1. Open your terminal or command prompt.
 2. Use the following command to clone the repository:
-   ```bash
-   git clone https://github.com/thaumaturgists/Vocational-Motivation.git
-   ```
+```
+git clone https://github.com/thaumaturgists/Vocational-Motivation.git
+```
 
 === Setting Up Your Development Environment ===
-1. Ensure you have the necessary software installed (e.g., Node.js, npm).
-2. Navigate to the project directory:
-   ```bash
-   cd vocational-motivation
-   ```
-3. Install the required dependencies:
-   ```bash
-   npm install
-   ```
+1. Ensure you have the necessary software installed (e.g., [https://nodejs.org/en/download/ Node.js], [https://docs.npmjs.com/downloading-and-installing-node-js-and-npm/ npm].)
 
+2.Navigate to the project directory:
+```
+cd path/to/your-project-directory/Vocational-Motivation
+```
+
+3. Install the required dependencies:
+```
+npm install
+```
 == 3. Creating Your Quiz Website ==
 This section covers the steps to create your quiz website.
 
 === Opening the Repository ===
-Open the project in your preferred code editor (e.g., Visual Studio Code).
+Open the project in your preferred code editor (e.g., [https://code.visualstudio.com/download Visual Studio Code]).
 
 === Understanding the Project Structure ===
 The project structure is organized as follows:
@@ -101,31 +102,32 @@ We encourage users to explore the features of the quiz website and contribute to
 Feel free to experiment with the code, add new features, and share your experiences with the community.
 
 == 8. Additional Resources ==
-* [GitHub Repository](https://https://github.com/thaumaturgists/Vocational-Motivation - Access the source code and contribute to the project.
-* [JavaScript Documentation](https://developer.mozilla.org/en-US/docs/Web/JavaScript) - Learn more about JavaScript and its features.
-* [CSS Documentation](https://developer.mozilla.org/en-US/docs/Web/CSS) - Explore CSS for styling your website.
-* [HTML Documentation](https://developer.mozilla.org/en-US/docs/Web/HTML) - Understand the structure of HTML documents.
-* [Node.js Documentation](https://nodejs.org/en/docs/) - Get familiar with Node.js for backend development.
-* [Recommended Tutorials](https://www.freecodecamp.org/) - FreeCodeCamp offers a variety of tutorials on web development.
+* [https://https://github.com/thaumaturgists/Vocational-Motivation/ GitHub Repository] - Access the source code and contribute to the project.
+* [https://developer.mozilla.org/en-US/docs/Web/JavaScript/ JavaScript Documentation] - Learn more about JavaScript and its features.
+* [https://developer.mozilla.org/en-US/docs/Web/CSS/ CSS Documentation] - Explore CSS for styling your website.
+* [https://developer.mozilla.org/en-US/docs/Web/HTML/ HTML Documentation] - Understand the structure of HTML documents.
+* [https://nodejs.org/en/docs/ Node.js Documentation] - Get familiar with Node.js for backend development.
+* [https://www.freecodecamp.org/ Recommended Tutorials] - FreeCodeCamp offers a variety of tutorials on web development.
 
 == Contributing ==
 We welcome contributions to the Vocational Motivation project! If you would like to help improve the quiz website, please follow these steps:
-
+```
 1. Fork the repository on GitHub.
 2. Create a new branch for your feature or bug fix.
 3. Make your changes and commit them with clear messages.
 4. Push your changes to your forked repository.
 5. Submit a pull request to the main repository.
+```
+
 
 Your contributions can help enhance the functionality and user experience of the quiz website!
 
 == License ==
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
+This project is licensed under the MIT License. See the [https://github.com/thaumaturgists/Vocational-Motivation/blob/main/LICENSE/ LICENSE] file for more details.
 
 == Acknowledgments ==
 * Thanks to all contributors and users who provide feedback and support.
 * Special thanks to the open-source community for the resources and tools that made this project possible.
 
 == Contact ==
-For any questions, suggestions, or feedback, please reach out to the project maintainer at [your-email@example.com].
-
+If you have any questions, suggestions, or feedback, feel free to reach out to the project maintainer via the GitHub inbox or by emailing pcadams313@gmail.com.
