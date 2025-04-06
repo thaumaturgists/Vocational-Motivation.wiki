@@ -26,6 +26,7 @@
 == 5. Adding Recommended Readings ==
 * Creating the Recommended Readings Container
 * [[CIW-JavaScript-Exam]]
+* [[Website 2]]
 
 == 6. Common Issues and Troubleshooting ==
 * FAQ
