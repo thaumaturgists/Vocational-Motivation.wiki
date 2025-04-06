@@ -1,0 +1,40 @@
+= Table of Contents =
+
+== 1. Introduction ==
+* Overview of Website 1
+* Purpose and Goals
+
+== 2. Getting Started ==
+* Cloning the Repository
+* Setting Up Your Development Environment
+
+== 3. Creating Your Website ==
+* Opening the Repository
+* Understanding the Project Structure
+* Using Templates
+
+== 4. Customizing Your Website ==
+* Modifying the Index Page
+** Changing the Feather and Cap
+** Updating the Title
+* Working with Floating Counters
+* Replacing Section Containers
+** Example Structure
+* Adding Content
+** Example Structure for Topics
+
+== 5. Adding Recommended Readings ==
+* Creating the Recommended Readings Container
+* Linking to Other Resources
+
+== 6. Common Issues and Troubleshooting ==
+* FAQ
+* Solutions to Common Problems
+
+== 7. Conclusion ==
+* Final Thoughts
+* Encouragement to Explore Further
+
+== 8. Additional Resources ==
+* Links to Documentation
+* Recommended Tutorials
