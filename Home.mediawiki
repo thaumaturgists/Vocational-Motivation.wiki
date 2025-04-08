@@ -53,8 +53,10 @@ Vocational-Motivation/
     │   │   ├── pinfeather.js
     │   │   ├── quiz.js
     │   │   └── ui.js
-    │   └── templates/          (Folder for templates)
-    │       └── featherINstyle.txt
+    │   ├── templates/          (Folder for templates)
+    │   │       └── featherINstyle.txt
+    │   └──security/            (Folder for Security data)
+    │       └─SRI.md
     └── Main-Subject-Exam/
         ├── Mound/              (Folder Used for testing and pitching ideas)
         └── builds/             (Folders that hold your website and unique builds)
