@@ -42,7 +42,7 @@ The project structure is organized as follows:
 ```
 Vocational-Motivation/
     ├── README.md               (Project overview and instructions)
-    ├── index.html              (The main HTML file for the quiz choices.)
+    ├── index.html              (The main HTML file for the Main Subject choices.)
     ├── INCAP/                  (Source Folder)
     │   ├── assets/             (Folder for images and other assets)
     │   │   └── feather.png
