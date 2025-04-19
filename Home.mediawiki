@@ -55,7 +55,7 @@ Vocational-Motivation/
     │   │   └── ui.js
     │   ├── templates/          (Folder for templates)
     │   │       └── featherINstyle.txt
-    │   └──security/            (Folder for Security data)
+    │   └──security/            (Folder for Security Info)
     │       └─SRI.md
     └── Main-Subject-Exam/
         ├── Mound/              (Folder Used for testing and pitching ideas)
