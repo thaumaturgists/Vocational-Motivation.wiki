@@ -166,9 +166,9 @@ Make sure to place the articles inside the container's `<div>` and `<section>` a
     <h3 class="toggle" onclick="toggleContent('content1')"><a href="#1">Summary & Quick Review</a></h3>
     <div class="content" id="content1">
 
-        // your previous content here...
+      <!-- // your previous content here... -->
 
-        // Make sure your new article content is above the </div></section> here.
+      <!-- // Make sure your new article content is above the </div></section> here. -->
     </div>
 </section>
 ```
