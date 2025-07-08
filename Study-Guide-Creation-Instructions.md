@@ -342,6 +342,7 @@ Use the following prompt to generate the articles:
 ```prompt
 Use this section of HTML as a reference to form the new HTML in with sanitation if needed, build me a study guide, in HTML, for the given information. Simplify and update anything you feel the need to. Show only the article and what is in it.
 ```
+After you do this the first time you should just be able to past your next article section information making this streamlined.
 
 ### 7.3 Fix Up Instructions
 
