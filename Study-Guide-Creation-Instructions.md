@@ -52,6 +52,192 @@ Start with a document that replaces "Quiz Title Here" with your actual title. St
 3.0
   └──...
 ```
+---
+#### 4.2 Prompting
+I used this prompt to get the given information
+```
+CIW-JavaScript-Specialist-Exam
+• Gathering information for exam.
+• Requires revision and addition.
+-------------------------------------------
+
+2.5 Create and Use Custom JavaScript Objects
+2.5.1 Creating a Custom Object
+
+simple-example-here
+
+more-complex-example-here
+
+This is a constructor function.
+
+
+Study Guide: Section 2.5.1 - Creating Custom JavaScript Objects
+Introduction to Custom Objects:
+In JavaScript, you can create custom objects to represent complex data structures or entities. These objects can have properties and methods that define their behavior.
+Creating Custom Objects Using Object Literal:
+
+simple-example-here
+
+
+more-complex-example-here
+
+
+Creating Custom Objects Using Constructor Functions:
+
+simple-example-here
+
+
+more-complex-example-here
+
+
+Creating Custom Objects Using ES6 Classes:
+
+simple-example-here
+
+
+more-complex-example-here
+```
+and you may get an output like this:
+```
+Here's a structured study guide for Section 2.5.1 on creating custom JavaScript objects, including simple and more complex examples for each method of creation.
+
+### Study Guide: Section 2.5.1 - Creating Custom JavaScript Objects
+
+#### Introduction to Custom Objects
+In JavaScript, custom objects allow you to represent complex data structures or entities. These objects can encapsulate both properties (data) and methods (functions) that define their behavior.
+
+---
+
+### Creating Custom Objects
+
+#### 1. Using Object Literals
+
+**Simple Example:**
+-javascript
+const car = {
+    make: 'Toyota',
+    model: 'Camry',
+    year: 2020,
+    start: function() {
+        console.log('Car started');
+    }
+};
+
+car.start(); // Output: Car started
+-js
+
+**More Complex Example:**
+-javascript
+const student = {
+    name: 'John Doe',
+    age: 21,
+    courses: ['Math', 'Science', 'History'],
+    enroll: function(course) {
+        this.courses.push(course);
+        console.log(`${this.name} has enrolled in ${course}`);
+    }
+};
+
+student.enroll('Art'); // Output: John Doe has enrolled in Art
+console.log(student.courses); // Output: ['Math', 'Science', 'History', 'Art']
+-js
+
+---
+
+#### 2. Using Constructor Functions
+
+**Simple Example:**
+-javascript
+function Person(name, age) {
+    this.name = name;
+    this.age = age;
+    this.greet = function() {
+        console.log(`Hello, my name is ${this.name}`);
+    };
+}
+
+const person1 = new Person('Alice', 30);
+person1.greet(); // Output: Hello, my name is Alice
+-js
+
+**More Complex Example:**
+-javascript
+function Book(title, author, year) {
+    this.title = title;
+    this.author = author;
+    this.year = year;
+    this.getSummary = function() {
+        return `${this.title} was written by ${this.author} in ${this.year}.`;
+    };
+}
+
+const book1 = new Book('1984', 'George Orwell', 1949);
+console.log(book1.getSummary()); // Output: 1984 was written by George Orwell in 1949.
+-js
+
+---
+
+#### 3. Using ES6 Classes
+
+**Simple Example:**
+-javascript
+class Animal {
+    constructor(name, species) {
+        this.name = name;
+        this.species = species;
+    }
+
+    speak() {
+        console.log(`${this.name} makes a noise.`);
+    }
+}
+
+const dog = new Animal('Rex', 'Dog');
+dog.speak(); // Output: Rex makes a noise.
+-js
+
+**More Complex Example:**
+-javascript
+class Vehicle {
+    constructor(make, model, year) {
+        this.make = make;
+        this.model = model;
+        this.year = year;
+    }
+
+    getDetails() {
+        return `${this.year} ${this.make} ${this.model}`;
+    }
+}
+
+class Car extends Vehicle {
+    constructor(make, model, year, doors) {
+        super(make, model, year);
+        this.doors = doors;
+    }
+
+    getCarDetails() {
+        return `${this.getDetails()} with ${this.doors} doors.`;
+    }
+}
+
+const myCar = new Car('Honda', 'Civic', 2022, 4);
+console.log(myCar.getCarDetails()); // Output: 2022 Honda Civic with 4 doors.
+-js
+
+---
+
+### Summary
+- **Object Literals** are a quick way to create objects with properties and methods.
+- **Constructor Functions** allow for the creation of multiple instances of an object type.
+- **ES6 Classes** provide a more modern syntax for creating objects and support inheritance.
+
+This guide should help you understand how to create and use custom JavaScript objects effectively.
+```
+
+#### 4.2 Usage
+
+You can trim and review the new content, remember simple is always better, and leave what only you need to use in your HTML.
 
 ### 5. HTML Template
 
