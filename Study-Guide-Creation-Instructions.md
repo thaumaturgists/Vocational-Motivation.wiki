@@ -287,7 +287,7 @@ After replacing "Your Topic Here," you can create your desired HTML or ask AI to
 When ready, use the following prompt to generate your study guide in HTML:
 
 ```prompt
-Please, use this section of HTML as a reference to form the new HTML in, build me a study guide, in HTML, for the given information. Simplify and update anything you feel the need to.
+Use this section of HTML as a reference to form the new HTML in with sanitation if needed, build me a study guide, in HTML, for the given information. Simplify and update anything you feel the need to. Show only what's in the section and what's in it.
 ```
 
 ### 7. Adding Quiz Sections
@@ -340,7 +340,7 @@ For the next section, prompt for the articles using the following structure:
 Use the following prompt to generate the articles:
 
 ```prompt
-Please, use this section of HTML as a reference to form the new HTML in, build me a study guide, in HTML, for the given information. Simplify and update anything you feel the need to.
+Use this section of HTML as a reference to form the new HTML in with sanitation if needed, build me a study guide, in HTML, for the given information. Simplify and update anything you feel the need to. Show only the article and what is in it.
 ```
 
 ### 7.3 Fix Up Instructions
