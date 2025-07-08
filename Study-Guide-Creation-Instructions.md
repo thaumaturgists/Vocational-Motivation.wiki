@@ -155,6 +155,21 @@ Use the following prompt to generate the articles:
 Please, use this section of HTML as a reference to form the new HTML in, build me a study guide, in HTML, for the given information. Simplify and update anything you feel the need to.
 ```
 
+#### 7.3 fix up
+
+The onclick toggleContent and id need to be adjusted, and if you wish the href can be made for when the user clicks the toggle is goes to the referenced id.
+```html
+    <h3 class="toggle" onclick="toggleContent('content1')"><a href="#1">Summary & Quick Review</a></h3>
+    <div class="content" id="content1">
+        <article class="section">
+            <h4 id="2.4.1">2.4.1 The String Object</h4>
+```
+``onclick="toggleContent('content1')`` To ``onclick="toggleContent('content2')`` Or whichever number the next toggle is.
+
+``<div class="content" id="content2">`` To ``<div class="content" id="content2">`` This tells toggleContent "I want the corresponding id opened/closed up"
+
+``<h4 id="2.4.1">2.4.1 The String Object</h4>`` To ``<h4 id="#241">2.4.1 The String Object</h4>`` change the id without the dots and add 'a' letter in th front, and you can put your herf #1 for this if you wish. ``<a href="#1">Summary & Quick Review</a></h3>`` To ``<a href="#a241">Summary & Quick Review</a></h3>``. I add 'a' in front for compatible
+
 ### 8. Finalizing Your HTML Structure
 
 #### 8.1 Placing Articles in the Container
