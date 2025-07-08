@@ -97,7 +97,7 @@ simple-example-here
 
 more-complex-example-here
 ```
-and you may get an output like this:
+#### and you may get an output like this:
 ```
 Here's a structured study guide for Section 2.5.1 on creating custom JavaScript objects, including simple and more complex examples for each method of creation.
 
@@ -238,6 +238,8 @@ This guide should help you understand how to create and use custom JavaScript ob
 #### 4.2 Usage
 
 You can trim and review the new content, remember simple is always better, and leave what only you need to use in your HTML.
+
+You may put your new content with the HTML template below.
 
 ### 5. HTML Template
 
